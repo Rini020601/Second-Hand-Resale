@@ -1,0 +1,78 @@
+{
+  "metrics": {
+    "fmv_mape_pct": 18.74,
+    "fmv_log_r2": 0.9503,
+    "fmv_mae_usd": 89.14,
+    "survival_c_index": 0.6919,
+    "brier_day_7": 0.1804,
+    "brier_day_14": 0.2057,
+    "brier_day_30": 0.1674,
+    "integrated_brier_score": 0.1845,
+    "train_listings": 8000,
+    "test_listings": 2000,
+    "train_person_period_rows": 147636,
+    "censoring_rate_pct": 23.79
+  },
+  "category_benchmarks": [
+    {
+      "category": "Sneakers & Streetwear",
+      "listing_count": 2126,
+      "sell_through_rate_pct": 81.5,
+      "median_days_to_sell": 7.0,
+      "avg_sold_price_usd": 175.48,
+      "monthly_decay_rate_pct": 2.53,
+      "value_half_life_months": 27.4,
+      "residual_floor_pct": 48.4
+    },
+    {
+      "category": "Electronics / Smartphones",
+      "listing_count": 2337,
+      "sell_through_rate_pct": 78.5,
+      "median_days_to_sell": 6.0,
+      "avg_sold_price_usd": 356.37,
+      "monthly_decay_rate_pct": 3.58,
+      "value_half_life_months": 19.4,
+      "residual_floor_pct": 20.4
+    },
+    {
+      "category": "Vintage & Collectibles",
+      "listing_count": 1286,
+      "sell_through_rate_pct": 75.2,
+      "median_days_to_sell": 11.0,
+      "avg_sold_price_usd": 197.16,
+      "monthly_decay_rate_pct": 2.89,
+      "value_half_life_months": 24.0,
+      "residual_floor_pct": 85.0
+    },
+    {
+      "category": "Home & Audio Gear",
+      "listing_count": 1267,
+      "sell_through_rate_pct": 73.6,
+      "median_days_to_sell": 9.0,
+      "avg_sold_price_usd": 258.89,
+      "monthly_decay_rate_pct": 3.83,
+      "value_half_life_months": 18.1,
+      "residual_floor_pct": 45.7
+    },
+    {
+      "category": "Laptops & GPUs",
+      "listing_count": 1787,
+      "sell_through_rate_pct": 73.1,
+      "median_days_to_sell": 8.0,
+      "avg_sold_price_usd": 618.31,
+      "monthly_decay_rate_pct": 4.69,
+      "value_half_life_months": 14.8,
+      "residual_floor_pct": 32.6
+    },
+    {
+      "category": "Luxury Handbags & Watches",
+      "listing_count": 1197,
+      "sell_through_rate_pct": 70.8,
+      "median_days_to_sell": 12.0,
+      "avg_sold_price_usd": 1755.82,
+      "monthly_decay_rate_pct": 2.15,
+      "value_half_life_months": 32.2,
+      "residual_floor_pct": 78.4
+    }
+  ]
+}
